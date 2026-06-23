@@ -1,9 +1,4 @@
-# ==============================================================================
-# APEXPLANET CERTIFICATION SYSTEM — DATA ANALYTICS PIPELINE
-# Script: analysis.py
-# File Target: ecommerce_sales_34500.csv
-# Tasks Covered: Ingestion, Wrangling, Quality Auditing, EDA, & Dashboards
-# ==============================================================================
+
 
 import pandas as pd
 import os
